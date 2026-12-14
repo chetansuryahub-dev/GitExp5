@@ -1,3 +1,7 @@
 Initial Content
 Remote change 1
+HEAD
 Remote change 2
+=======
+Local change 2
+dc22e30 (Local update 2)
